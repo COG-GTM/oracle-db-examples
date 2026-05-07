@@ -1,9 +1,0 @@
-com/example/springapp/model/AllTables.class
-com/example/springapp/service/impl/EmployeeServiceImpl.class
-com/example/springapp/dao/impl/EmployeeDAOImpl.class
-com/example/springapp/dao/EmployeeDAO.class
-com/example/springapp/dao/AllTablesDAO.class
-com/example/springapp/PostgresJdbcApplication.class
-com/example/springapp/model/Employee.class
-com/example/springapp/service/EmployeeService.class
-com/example/springapp/dao/impl/AllTablesDAOImpl.class
