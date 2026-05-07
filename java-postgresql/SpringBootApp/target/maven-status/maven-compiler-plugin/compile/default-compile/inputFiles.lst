@@ -1,0 +1,9 @@
+/home/ubuntu/repos/oracle-db-examples/java-postgresql/SpringBootApp/src/main/java/com/example/springapp/model/AllTables.java
+/home/ubuntu/repos/oracle-db-examples/java-postgresql/SpringBootApp/src/main/java/com/example/springapp/dao/impl/EmployeeDAOImpl.java
+/home/ubuntu/repos/oracle-db-examples/java-postgresql/SpringBootApp/src/main/java/com/example/springapp/dao/EmployeeDAO.java
+/home/ubuntu/repos/oracle-db-examples/java-postgresql/SpringBootApp/src/main/java/com/example/springapp/service/impl/EmployeeServiceImpl.java
+/home/ubuntu/repos/oracle-db-examples/java-postgresql/SpringBootApp/src/main/java/com/example/springapp/service/EmployeeService.java
+/home/ubuntu/repos/oracle-db-examples/java-postgresql/SpringBootApp/src/main/java/com/example/springapp/dao/AllTablesDAO.java
+/home/ubuntu/repos/oracle-db-examples/java-postgresql/SpringBootApp/src/main/java/com/example/springapp/PostgresJdbcApplication.java
+/home/ubuntu/repos/oracle-db-examples/java-postgresql/SpringBootApp/src/main/java/com/example/springapp/model/Employee.java
+/home/ubuntu/repos/oracle-db-examples/java-postgresql/SpringBootApp/src/main/java/com/example/springapp/dao/impl/AllTablesDAOImpl.java
