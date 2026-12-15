@@ -26,6 +26,43 @@ This repository stores a variety of examples demonstrating how to use the Oracle
 | [text](./text) | Oracle Text examples |
 | [txeventq](./txeventq) | TxEventQ examples |
 
+## Getting started
+
+Each folder is a self-contained example with its own README; there is no top-level build. The general pattern:
+
+### Prerequisites
+- Git
+- An Oracle Database to connect to (for example [Oracle Database Free](https://www.oracle.com/database/free/) or an Autonomous Database), plus the connection details each example's README asks for
+- The toolchain for the example you pick: JDK 17+ and Maven 3.9+ (or the Gradle wrapper) for Java, Node.js 20+ for JavaScript, Python 3 for Python
+
+### Setup
+Clone with the `db-sample-schemas` submodule:
+
+```bash
+git clone --recurse-submodules https://github.com/COG-GTM/oracle-db-examples.git
+cd oracle-db-examples
+# already cloned without it:
+git submodule update --init
+```
+
+### Build and run
+Java (Maven) examples, for example `java/jdbc-boolean`:
+
+```bash
+cd java/jdbc-boolean
+mvn package        # builds target/jdbc-boolean-1.0-SNAPSHOT.jar
+```
+
+JavaScript (Node.js) examples, for example `javascript/rest-api/part-1-web-server-basics/hr_app`:
+
+```bash
+cd javascript/rest-api/part-1-web-server-basics/hr_app
+npm ci
+node index.js      # serves http://localhost:3000 (set HTTP_PORT to change)
+```
+
+Examples that talk to the database read their connection settings from the config file or environment variables named in their own README; set those before running them.
+
 ## Documentation
 You can find the online documentation of the Oracle Database under: [docs.oracle.com/en/database/](http://docs.oracle.com/en/database/)
 
