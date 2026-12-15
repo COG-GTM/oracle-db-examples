@@ -89,6 +89,7 @@ updates:
   - package-ecosystem: "docker"
     directories:
       - "/java/autonomousdb-wallet-secret-sample/src/main/docker"
+      - "/java/telegram-bot-quarkus/src/main/docker"
       - "/python/python-oracledb/containers"
     schedule:
       interval: "weekly"
