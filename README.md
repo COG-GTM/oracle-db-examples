@@ -32,8 +32,8 @@ Each folder is a self-contained example with its own README; there is no top-lev
 
 ### Prerequisites
 - Git
-- An Oracle Database to connect to (for example [Oracle Database Free](https://www.oracle.com/database/free/) or an Autonomous Database), plus the connection details each example's README asks for
-- The toolchain for the example you pick: JDK 17+ and Maven 3.9+ (or the Gradle wrapper) for Java, Node.js 20+ for JavaScript, Python 3 for Python
+- For examples that connect to a database: an Oracle Database (for example [Oracle Database Free](https://www.oracle.com/database/free/) or an Autonomous Database) and its connection details
+- The toolchain for the example you pick: a JDK at the version its `pom.xml` targets (21 for `java/jdbc-boolean`, 22 for some newer samples) and Maven 3.9+ (or the Gradle wrapper) for Java, Node.js 20+ for the Node.js examples, Python 3 for Python. The Nashorn and MLE examples under `javascript/` run inside the JVM or the database instead; see their READMEs
 
 ### Setup
 Clone with the `db-sample-schemas` submodule:
@@ -46,14 +46,17 @@ git submodule update --init
 ```
 
 ### Build and run
-Java (Maven) examples, for example `java/jdbc-boolean`:
+Run each block from the repository root.
+
+Java (Maven) examples, for example `java/jdbc-boolean`. Its query needs the `HQ_EMPLOYEE` table from `sql/hq_employee.sql` and the connection settings in `src/main/java/com/oracle/dev/jdbc/QueryWithBooleanDataTypeColumn.java`; set those first:
 
 ```bash
 cd java/jdbc-boolean
 mvn package        # builds target/jdbc-boolean-1.0-SNAPSHOT.jar
+mvn exec:java -Dexec.mainClass=com.oracle.dev.jdbc.QueryWithBooleanDataTypeColumn
 ```
 
-JavaScript (Node.js) examples, for example `javascript/rest-api/part-1-web-server-basics/hr_app`:
+JavaScript (Node.js) examples, for example `javascript/rest-api/part-1-web-server-basics/hr_app` (no database needed for this first part):
 
 ```bash
 cd javascript/rest-api/part-1-web-server-basics/hr_app
@@ -61,7 +64,7 @@ npm ci
 node index.js      # serves http://localhost:3000 (set HTTP_PORT to change)
 ```
 
-Examples that talk to the database read their connection settings from the config file or environment variables named in their own README; set those before running them.
+Examples that talk to the database read their connection settings from the config file, source constants or environment variables named in their own README or code; set those before running them.
 
 ## Documentation
 You can find the online documentation of the Oracle Database under: [docs.oracle.com/en/database/](http://docs.oracle.com/en/database/)
