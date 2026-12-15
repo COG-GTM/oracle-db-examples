@@ -28,7 +28,7 @@ This repository stores a variety of examples demonstrating how to use the Oracle
 
 ## Getting started
 
-Each folder is a self-contained example with its own README; there is no top-level build. The general pattern:
+Each folder is a self-contained example, most with their own README (a few, such as `Multicloud`, only hold the source); there is no top-level build. The general pattern:
 
 ### Prerequisites
 - Git
