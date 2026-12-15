@@ -1,0 +1,106 @@
+version: 2
+updates:
+  - package-ecosystem: "maven"
+    directories:
+      - "/java/23ai-springboot3-jdbc"
+      - "/java/23ai-springboot3-jpa-ucp"
+      - "/java/HRWebApp"
+      - "/java/SpringBootApp"
+      - "/java/autonomous-db-parurl"
+      - "/java/autonomousdb-wallet-secret-sample"
+      - "/java/hibernate-ucp"
+      - "/java/java-jdbc-db23ai-free"
+      - "/java/jdbc-bool-plsql"
+      - "/java/jdbc-boolean"
+      - "/java/jdbc-callablestatement"
+      - "/java/jdbc-centralized-config"
+      - "/java/jdbc-data-types"
+      - "/java/jdbc-driver-graalvm-nativeimage"
+      - "/java/jdbc-reactive-extensions-intro"
+      - "/java/jdbc-relational-duality-example"
+      - "/java/jdbc-resource-providers"
+      - "/java/jdbc/BasicSamples"
+      - "/java/jdbc/SessionlessTransactions"
+      - "/java/jdbc/SpringSharding/JDBCTemplate"
+      - "/java/jdbc/SpringSharding/JPA"
+      - "/java/jdbcdriver-virtual-threads"
+      - "/java/odsa-faas"
+      - "/java/odsa-spring"
+      - "/java/rsi-atp-vt"
+      - "/java/rsi-example"
+      - "/java/rsi-introduction"
+      - "/java/telegram-bot-quarkus"
+      - "/sagas/CloudBank-DEMO"
+      - "/sagas/SagaBenchmark"
+      - "/txeventq/jms-example"
+      - "/txeventq/kafka-connector-example/kafka_client"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+    groups:
+      maven-minor-and-patch:
+        update-types:
+          - "minor"
+          - "patch"
+  - package-ecosystem: "gradle"
+    directories:
+      - "/java/jdbc/statement-interceptor"
+      - "/java/micronaut-jsonview-demo-app"
+      - "/txeventq/okafka/Quickstart"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+    groups:
+      gradle-minor-and-patch:
+        update-types:
+          - "minor"
+          - "patch"
+  - package-ecosystem: "npm"
+    directories:
+      - "/javascript/files-up-and-down/hr_app_buffering"
+      - "/javascript/files-up-and-down/hr_app_streaming"
+      - "/javascript/idcs-authentication/hr_app"
+      - "/javascript/rest-api/part-1-web-server-basics/hr_app"
+      - "/javascript/rest-api/part-2-database-basics/hr_app"
+      - "/javascript/rest-api/part-3-handling-get-requests/hr_app"
+      - "/javascript/rest-api/part-4-handling-post-put-and-delete-requests/hr_app"
+      - "/javascript/rest-api/part-5-manual-pagination-sorting-and-filtering/hr_app"
+      - "/sagas/SagaBenchmark"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+    groups:
+      npm-minor-and-patch:
+        update-types:
+          - "minor"
+          - "patch"
+  - package-ecosystem: "pip"
+    directories:
+      - "/python/python-oracledb/containers"
+      - "/sagas/CloudBank-DEMO/Website"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+    groups:
+      pip-minor-and-patch:
+        update-types:
+          - "minor"
+          - "patch"
+  - package-ecosystem: "docker"
+    directories:
+      - "/java/autonomousdb-wallet-secret-sample/src/main/docker"
+      - "/java/telegram-bot-quarkus/src/main/docker"
+      - "/python/python-oracledb/containers"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+    groups:
+      docker-minor-and-patch:
+        update-types:
+          - "minor"
+          - "patch"
+  - package-ecosystem: "gitsubmodule"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
