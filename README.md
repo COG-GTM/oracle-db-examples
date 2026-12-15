@@ -48,7 +48,7 @@ git submodule update --init
 ### Build and run
 Run each block from the repository root.
 
-Java (Maven) examples, for example `java/jdbc-boolean`. Its query needs the `HQ_EMPLOYEE` table from `sql/hq_employee.sql` and the connection settings in `src/main/java/com/oracle/dev/jdbc/QueryWithBooleanDataTypeColumn.java`; set those first:
+Java (Maven) examples, for example `java/jdbc-boolean`. It needs Oracle Database 23ai (SQL `BOOLEAN`), the `HQ_EMPLOYEE` table from `sql/hq_employee.sql` and the connection settings in `src/main/java/com/oracle/dev/jdbc/QueryWithBooleanDataTypeColumn.java`; set those first:
 
 ```bash
 cd java/jdbc-boolean
