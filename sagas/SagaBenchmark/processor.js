@@ -22,12 +22,12 @@ function generateFlightData(ctx, flightId) {
   let a = [];
   for (let i = 0; i < numberOfCustomers; ++i) {
     a.push({
-      firstName: faker.name.firstName(),
-      lastName: faker.name.lastName(),
+      firstName: faker.person.firstName(),
+      lastName: faker.person.lastName(),
       birthdate: faker.date.birthdate().toISOString().split("T")[0],
-      gender: faker.name.gender(true).substring(0, 1),
+      gender: faker.person.sex().substring(0, 1).toUpperCase(),
       email: faker.internet.email(),
-      phonePrimary: faker.phone.number('###-###-####'),
+      phonePrimary: faker.helpers.replaceSymbols('###-###-####'),
       flightId: selectRandomFlightId(flightId),
       seatType: selectRandomSeatType(),
       seatNumber: generateRandomSeat()
@@ -75,11 +75,11 @@ function selectRandomFlightId(flightId) {
 }
 
 function generateCarRentalData(ctx) {
-  ctx.vars["carCustomer"] = faker.name.findName();
+  ctx.vars["carCustomer"] = faker.person.fullName();
   ctx.vars["carCustBirthDate"] = faker.date.birthdate().toISOString().split("T")[0];
-  ctx.vars["carCustPhone"] = faker.phone.number('###-###-####');
+  ctx.vars["carCustPhone"] = faker.helpers.replaceSymbols('###-###-####');
   ctx.vars["startDate"] = faker.date.soon().toISOString().split("T")[0];
-  ctx.vars["endDate"] = faker.date.soon(faker.random.numeric()).toISOString().split("T")[0];
+  ctx.vars["endDate"] = faker.date.soon({ days: faker.number.int({ min: 1, max: 9 }) }).toISOString().split("T")[0];
   ctx.vars["carType"] = selectRandomCarType();
   ctx.vars["diversLicense"] = generateRandomDriverLicense();
 }
@@ -97,7 +97,7 @@ function selectRandomCarType() {
 }
 
 function generateRandomDriverLicense() {
-  return faker.random.alpha(1) + faker.random.numeric(7);
+  return faker.string.alpha(1) + faker.string.numeric(7);
 }
 
 /**
