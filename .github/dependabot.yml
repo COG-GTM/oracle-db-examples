@@ -31,15 +31,7 @@ updates:
       - "/java/rsi-introduction"
       - "/java/telegram-bot-quarkus"
       - "/sagas/CloudBank-DEMO"
-      - "/sagas/CloudBank-DEMO/bankA"
-      - "/sagas/CloudBank-DEMO/bankB"
-      - "/sagas/CloudBank-DEMO/cloudbank"
-      - "/sagas/CloudBank-DEMO/creditscore"
       - "/sagas/SagaBenchmark"
-      - "/sagas/SagaBenchmark/airline"
-      - "/sagas/SagaBenchmark/car"
-      - "/sagas/SagaBenchmark/sqlgenerator"
-      - "/sagas/SagaBenchmark/travelagency"
       - "/txeventq/jms-example"
       - "/txeventq/kafka-connector-example/kafka_client"
     schedule:
@@ -53,8 +45,6 @@ updates:
   - package-ecosystem: "gradle"
     directories:
       - "/java/jdbc/statement-interceptor"
-      - "/java/jdbc/statement-interceptor/demo-app"
-      - "/java/jdbc/statement-interceptor/interceptor"
       - "/java/micronaut-jsonview-demo-app"
       - "/txeventq/okafka/Quickstart"
     schedule:
