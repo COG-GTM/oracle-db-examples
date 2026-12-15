@@ -33,7 +33,7 @@ Each folder is a self-contained example with its own README; there is no top-lev
 ### Prerequisites
 - Git
 - For examples that connect to a database: an Oracle Database (for example [Oracle Database Free](https://www.oracle.com/database/free/) or an Autonomous Database) and its connection details
-- The toolchain for the example you pick: a JDK at the version its `pom.xml` targets (21 for `java/jdbc-boolean`, 22 for some newer samples) and Maven 3.9+ for Java (Gradle examples: use their `gradlew` if they ship one, otherwise Gradle 8.5+, and build multi-module ones from the folder with `settings.gradle`), Node.js 20+ for the Node.js examples, Python 3 for Python. The Nashorn and MLE examples under `javascript/` run inside the JVM or the database instead; see their READMEs
+- The toolchain for the example you pick: a JDK at the version its `pom.xml` targets (21 for `java/jdbc-boolean`, 22 for some newer samples) and Maven 3.9+ for Java (Gradle examples: use their `gradlew` if they ship it with `gradle/wrapper/gradle-wrapper.jar`, otherwise Gradle 8.5+, and build multi-module ones from the folder with `settings.gradle`), Node.js 20+ for the Node.js examples, Python 3 for Python. The Nashorn and MLE examples under `javascript/` run inside the JVM or the database instead; see their READMEs
 
 ### Setup
 Clone with the `db-sample-schemas` submodule:
