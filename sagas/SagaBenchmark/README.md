@@ -4,7 +4,7 @@ Repository for saga benchmark application.  This application mimics a real appli
 
 ## Getting started
 
-In order to drive the application, you will need to install Artillery (global installation is recommended).
+In order to drive the application, you will need Node.js 22.18 or later (`artillery@latest` needs it, and the driver's `@faker-js/faker` 10 dependency needs `^20.19`, `^22.13` or `>=24`) and Artillery (global installation is recommended).
 
 ```
 npm install -g artillery@latest
