@@ -10,8 +10,8 @@
   "license": "Apache-2.0",
   "dependencies": {
     "express": "^4.22.1",
-    "express-session": "^1.18.1",
-    "morgan": "^1.9.1",
+    "express-session": "^1.19.0",
+    "morgan": "^1.12.1",
     "oracledb": "^3.1.2",
     "passport": "^0.6.0"
   }
